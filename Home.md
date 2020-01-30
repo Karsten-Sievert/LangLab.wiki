@@ -17,6 +17,8 @@ Those files usually have a fixed structure, typically:
 
 The idea behind this project is to have an Android app that understands the structure of such files, cuts them into phrases and presents them in changing order.  Additionally, the app will use the microphone to record the learner and analyse how well the phrase is learned and will adjust the probability of presenting this phrase.
 
+Here is an overview over the [Architecture](Architecture).
+
 Several learning modes can be implemented:
 
 * Pronounciation:  
@@ -36,6 +38,3 @@ Several learning modes can be implemented:
     * Play seconds language as confirmation
 
 This app will not have bundled audio files. It will be tested against many freely available training material, though.
-
-
-
