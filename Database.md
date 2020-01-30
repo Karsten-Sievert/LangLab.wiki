@@ -1,6 +1,6 @@
 # Database
 
-Is sqlite3 available?
+use  android.database.sqlite, encapsulated in [Room](https://developer.android.com/training/data-storage/room)
 
 Structure:
 * A Package contains MP3 files
