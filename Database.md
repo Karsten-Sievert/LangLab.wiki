@@ -28,6 +28,7 @@ Structure:
 * Learning modes contain
     * modeID
     * name, like "Pronunciation Training"
+    * (applicable) packageID
     * mean quality (self learning expectation coefficient, 0.0 .. 1.0, init: 0.5)
     * schedules like e.g. "first:second:record:compare-second":
         * scheduleID
@@ -40,4 +41,7 @@ Structure:
             * op_type (play/record/compare-first/compare-second/pause/repeat/...)
 
 A new mode initializes all its scores in all package->files->phrases
+
 A new package->file initializes all its phrases->scores for all modes
+
+Schedule templates are provided (in DB or in code) and serve as starting points for learning mode schedules.
