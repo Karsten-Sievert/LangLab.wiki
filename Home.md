@@ -1,5 +1,5 @@
 # LangLab
-[[Architecture]] [[Menu]]
+| [[Architecture]] | [[Menu]] |
 
 A language lab that makes your audio files for vocabulary learning more accessable and valuable!
 
